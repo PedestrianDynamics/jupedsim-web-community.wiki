@@ -12,8 +12,7 @@ This page documents how premovement times are computed and applied in Web-Based-
 
 - At least one distribution area has premovement enabled (`use_premovement=true`).
 - This page describes current `main` behavior in repository code paths listed below.
-- Premovement delays are sampled for immediate spawn distributions; flow spawning behavior is listed in [Current behavior notes](#current-behavior-notes).
-
+- Premovement delays are sampled for immediate spawn distributions;
 ## Where premovement is configured
 
 Premovement is configured per distribution area in the `Distribution Editor`:
@@ -23,11 +22,8 @@ Premovement is configured per distribution area in the `Distribution Editor`:
 - Parameters: `premovement_param_a`, `premovement_param_b`
 - Optional seed: `premovement_seed`
 
-Frontend defaults are defined in `frontend/src/utils/distributionParameters.js`.
 
 ## Distribution sampling formulas
-
-Backend sampling is implemented in `backend/utils/premovement_distributions.py`.
 
 For each agent $i$, a delay $t_i$ (seconds) is sampled as:
 
