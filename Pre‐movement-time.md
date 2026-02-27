@@ -106,5 +106,9 @@ PRESETS = {
     "LognormalDistribution, "params": {"a": 1.5, "b": 0.9}},  # median≈7s
 }
 ```
-<img width="5370" height="2954" alt="premovement" src="https://github.com/user-attachments/assets/6d1bee9e-f30d-4c84-92a0-1b39abb1b324" />
+
+<img width="1000" height="550" alt="premove1" src="https://github.com/user-attachments/assets/9157f22c-c7d0-48eb-80c6-e45c8cb153ff" />
+
+
+
 
