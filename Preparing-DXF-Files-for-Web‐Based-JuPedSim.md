@@ -1,3 +1,5 @@
+# Preparing DXF Files for Web‐Based JuPedSim
+
 ## Goal
 
 Prepare a DXF so the app can import geometry without parser errors and generate usable simulation elements.
