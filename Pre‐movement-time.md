@@ -95,3 +95,20 @@ This is a threshold rule, not a gradual ramp.
 - `evacuation_time`: computed from final frame index as `last_frame * dt` with `dt=0.1`
 
 `evacuation_time` is not adjusted by subtracting `premovement_time`.
+
+## Example usage 
+
+```
+PRESETS = {
+    "GammaDistribution, "params": {"a": 1.0, "b": 2.0}},      # mean=2s
+    "GammaDistribution, "params": {"a": 2.0, "b": 3.0}},      # mean=6s
+    "UniformDistribution, "params": {"a": 0.5, "b": 5.0}},  # 0.5-5s
+    "UniformDistribution, "params": {"a": 5.0, "b": 15.0}}, # 5-15s
+    "WeibullDistribution, "params": {"a": 2.0, "b": 2.0}},  # mean≈1.8s
+    "WeibullDistribution, "params": {"a": 5.0, "b": 1.0}},  # mean=5s
+    "LognormalDistribution, "params": {"a": 0.0, "b": 0.5}},  # median≈1.6s
+    "LognormalDistribution, "params": {"a": 1.5, "b": 0.9}},  # median≈7s
+}
+```
+<img width="5370" height="2954" alt="premovement" src="https://github.com/user-attachments/assets/6d1bee9e-f30d-4c84-92a0-1b39abb1b324" />
+
