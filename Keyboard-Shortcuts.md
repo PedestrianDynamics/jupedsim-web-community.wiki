@@ -8,8 +8,8 @@ canvas editor. Shortcuts are organized in two layers:
 - **Drawing-context keys** fire only while you are placing vertices in a
   polygon (walkable boundary or obstacle).
 
-The two layers never collide: a key like `X` means "lock to X axis" while
-drawing, and "switch to Erase mode" outside drawing.
+The two layers never collide: `P` means "snap perpendicular to last
+segment" while drawing, and "toggle pan mode" outside drawing.
 
 ## Global mode keys
 
