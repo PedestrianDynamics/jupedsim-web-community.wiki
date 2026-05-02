@@ -2,6 +2,8 @@
 
 **A free, browser-based interface for pedestrian crowd dynamics research and evacuation analysis.**
 
+[![Watch the video](https://img.youtube.com/vi/5uIujwpb09o/maxresdefault.jpg)](https://www.youtube.com/watch?v=5uIujwpb09o)
+
 ---
 
 ## Overview
