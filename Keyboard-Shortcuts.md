@@ -26,7 +26,7 @@ segment" while drawing, and "toggle pan mode" outside drawing.
 | `Z` then `V` | Zoom Previous (restore the last view) |
 | `Space` (held) | Temporary pan while held |
 | `Arrow keys` | Pan viewport (accelerates on rapid repeats) |
-| `Home` | Recenter viewport |
+| `Home` or `H` | Recenter viewport |
 | `Esc` | Clear selection / cancel current mode → Select |
 | `Delete` / `Backspace` | Delete current selection |
 | `Shift+P` | Toggle perf overlay |
